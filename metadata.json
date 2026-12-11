@@ -1,0 +1,6 @@
+{
+  "name": "Kestrel Inventory & POS",
+  "description": "Production-grade digital inventory, point of sale, promotions, loyalty, and business analytics platform for retail teams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
